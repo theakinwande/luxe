@@ -2,6 +2,7 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
+import Link from "next/link";
 
 export default function CTA() {
   const ref = useRef(null);
@@ -65,18 +66,18 @@ export default function CTA() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.5 }}
         >
-          <a
-            href="#"
+          <Link
+            href="/contact"
             className="px-12 py-5 bg-gold text-dark text-sm tracking-[0.2em] uppercase font-medium hover:bg-gold-light transition-all duration-300 hover:shadow-[0_0_40px_rgba(201,169,110,0.3)]"
           >
             Schedule a Viewing
-          </a>
-          <a
-            href="#"
+          </Link>
+          <Link
+            href="/contact"
             className="px-12 py-5 border border-white/20 text-white text-sm tracking-[0.2em] uppercase hover:border-gold hover:text-gold transition-all duration-300"
           >
             Contact Us
-          </a>
+          </Link>
         </motion.div>
       </div>
     </section>

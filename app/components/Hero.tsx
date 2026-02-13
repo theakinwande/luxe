@@ -2,6 +2,7 @@
 
 import { motion, type Variants } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 const letterAnimation: Variants = {
   hidden: { y: 100, opacity: 0 },
   visible: (i: number) => ({
@@ -103,8 +104,8 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.8, duration: 0.8 }}
         >
-          <a
-            href="#properties"
+          <Link
+            href="/properties"
             className="inline-flex items-center gap-3 text-sm tracking-[0.3em] uppercase text-white border border-white/30 px-10 py-4 hover:bg-white hover:text-dark transition-all duration-500"
           >
             Explore
@@ -118,7 +119,7 @@ export default function Hero() {
             >
               <path d="M7 17L17 7M17 7H7M17 7V17" />
             </svg>
-          </a>
+          </Link>
         </motion.div>
       </div>
 

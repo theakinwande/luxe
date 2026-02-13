@@ -3,6 +3,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function About() {
   const ref = useRef(null);
@@ -95,16 +96,19 @@ export default function About() {
             backdrop for life&apos;s most extraordinary moments.
           </motion.p>
 
-          <motion.a
-            href="about"
-            className="inline-flex items-center gap-3 text-sm tracking-[0.2em] uppercase text-gold group"
+          <motion.div
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : {}}
             transition={{ delay: 0.8, duration: 0.6 }}
           >
-            Learn Our Story
-            <span className="inline-block w-8 h-px bg-gold group-hover:w-12 transition-all duration-300" />
-          </motion.a>
+            <Link
+              href="/about"
+              className="inline-flex items-center gap-3 text-sm tracking-[0.2em] uppercase text-gold group"
+            >
+              Learn Our Story
+              <span className="inline-block w-8 h-px bg-gold group-hover:w-12 transition-all duration-300" />
+            </Link>
+          </motion.div>
         </div>
       </div>
     </section>
